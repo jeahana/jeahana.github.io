@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-title-ko="문의하기 — ZeroCal" data-title-en="Contact Support — ZeroCal">문의하기 — ZeroCal</title>
+  <meta name="description" content="Contact ZeroCal support for bug reports, feature requests, purchase restoration, or privacy questions." />
+  <link rel="icon" type="image/png" href="../../assets/icons/zerocal.png" />
+  <link rel="stylesheet" href="../../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand-link" href="../../index.html">
+          <span data-lang="ko">앱 지원</span>
+          <span data-lang="en">Support</span>
+        </a>
+        <span class="brand-sep">/</span>
+        <a class="brand-link" href="./index.html">
+          <img class="brand-icon" src="../../assets/icons/zerocal.png" alt="ZeroCal icon" />
+          <span>ZeroCal</span>
+        </a>
+      </div>
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" data-toggle-theme aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="app-subnav" aria-label="ZeroCal Navigation">
+    <div class="app-subnav-inner">
+      <a class="subnav-link" href="./index.html">
+        <span data-lang="ko">지원 메인</span>
+        <span data-lang="en">Overview</span>
+      </a>
+      <a class="subnav-link" href="./faq.html">
+        <span data-lang="ko">자주 묻는 질문</span>
+        <span data-lang="en">FAQ</span>
+      </a>
+      <a class="subnav-link" href="./contact.html" aria-current="page">
+        <span data-lang="ko">문의하기</span>
+        <span data-lang="en">Contact</span>
+      </a>
+      <a class="subnav-link" href="./privacy.html">
+        <span data-lang="ko">개인정보처리방침</span>
+        <span data-lang="en">Privacy Policy</span>
+      </a>
+      <a class="subnav-link" href="./terms.html">
+        <span data-lang="ko">이용약관</span>
+        <span data-lang="en">Terms of Service</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="container stack">
+    <section class="card">
+      <div data-lang="ko">
+        <h1 class="page-title">ZeroCal 문의하기</h1>
+        <p class="page-subtitle">앱 사용 중 불편한 점, 오류 제보, 기능 제안, 결제·복원 문의를 남겨주시면 확인 후 답변드리겠습니다.</p>
+      </div>
+      <div data-lang="en">
+        <h1 class="page-title">Contact ZeroCal Support</h1>
+        <p class="page-subtitle">Report a bug, suggest a feature, or ask a question about ZeroCal Pro or privacy. We'll respond as soon as possible.</p>
+      </div>
+
+      <div class="btn-row" style="margin-top:14px;">
+        <a class="btn btn-outline btn-sm" href="mailto:jeahana@gmail.com">
+          ✉️ jeahana@gmail.com
+        </a>
+        <button type="button" class="btn btn-outline btn-sm" data-copy-text="jeahana@gmail.com">
+          <span data-lang="ko">이메일 복사</span>
+          <span data-lang="en">Copy Email</span>
+        </button>
+        <a class="btn btn-outline btn-sm" href="./faq.html">
+          <span data-lang="ko">FAQ 먼저 확인하기</span>
+          <span data-lang="en">Check FAQ First</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <!--
+        Formspree / Web3Forms 사용 시:
+        assets/js/site.js 의 CONTACT_CONFIG.FORM_ENDPOINT 에 URL을 입력하거나,
+        아래 form 태그의 data-endpoint="" 속성에 엔드포인트를 입력하세요.
+      -->
+      <form id="support-contact-form" data-endpoint="" novalidate>
+        <input type="hidden" name="app" value="ZeroCal (com.jeahana.zerocal)" />
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label class="form-label" for="contact-category">
+              <span data-lang="ko">문의 유형</span>
+              <span data-lang="en">Inquiry Type</span>
+              <span class="required-mark">*</span>
+            </label>
+            <select id="contact-category" name="category" class="form-control" required>
+              <option value="Bug Report" data-label-ko="버그 / 오류 제보" data-label-en="Bug Report">버그 / 오류 제보</option>
+              <option value="Feature Request" data-label-ko="기능 제안" data-label-en="Feature Request">기능 제안</option>
+              <option value="Pro & Billing" data-label-ko="ZeroCal Pro 결제 / 복원" data-label-en="ZeroCal Pro / Restore Purchase">ZeroCal Pro 결제 / 복원</option>
+              <option value="Health Sync" data-label-ko="건강 앱 연동 (HealthKit / Health Connect)" data-label-en="Health Sync (HealthKit / Health Connect)">건강 앱 연동 (HealthKit / Health Connect)</option>
+              <option value="Privacy & Data" data-label-ko="개인정보 / 데이터 문의" data-label-en="Privacy & Data">개인정보 / 데이터 문의</option>
+              <option value="Other" data-label-ko="기타 문의" data-label-en="Other">기타 문의</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-email">
+              <span data-lang="ko">답변 받을 이메일</span>
+              <span data-lang="en">Your Email</span>
+              <span class="required-mark">*</span>
+            </label>
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              class="form-control"
+              required
+              placeholder="you@example.com"
+              data-placeholder-ko="답변 받으실 이메일 주소"
+              data-placeholder-en="you@example.com"
+            />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-platform">
+              <span data-lang="ko">사용 기기 / OS</span>
+              <span data-lang="en">Platform / Device</span>
+            </label>
+            <select id="contact-platform" name="platform" class="form-control">
+              <option value="iOS" data-label-ko="iOS (iPhone / iPad)" data-label-en="iOS (iPhone / iPad)">iOS (iPhone / iPad)</option>
+              <option value="Android" data-label-ko="Android" data-label-en="Android">Android</option>
+              <option value="Other" data-label-ko="기타 / 해당 없음" data-label-en="Other / N/A">기타 / 해당 없음</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-version">
+              <span data-lang="ko">앱 버전 (선택)</span>
+              <span data-lang="en">App Version (Optional)</span>
+            </label>
+            <input
+              id="contact-version"
+              name="app_version"
+              type="text"
+              class="form-control"
+              placeholder="예: 1.0.1"
+              data-placeholder-ko="예: 1.0.1 (설정 하단에서 확인)"
+              data-placeholder-en="e.g., 1.0.1 (found in Settings)"
+            />
+          </div>
+
+          <div class="form-field form-field-full">
+            <label class="form-label" for="contact-subject">
+              <span data-lang="ko">제목</span>
+              <span data-lang="en">Subject</span>
+              <span class="required-mark">*</span>
+            </label>
+            <input
+              id="contact-subject"
+              name="subject"
+              type="text"
+              class="form-control"
+              required
+              placeholder="문의 제목을 입력해 주세요"
+              data-placeholder-ko="문의 제목을 입력해 주세요"
+              data-placeholder-en="Brief summary of your inquiry"
+            />
+          </div>
+
+          <div class="form-field form-field-full">
+            <label class="form-label" for="contact-message">
+              <span data-lang="ko">문의 내용</span>
+              <span data-lang="en">Message</span>
+              <span class="required-mark">*</span>
+            </label>
+            <textarea
+              id="contact-message"
+              name="message"
+              class="form-control"
+              required
+              placeholder="발생한 상황이나 궁금한 내용을 자세히 적어주시면 빠른 해결에 도움이 됩니다."
+              data-placeholder-ko="발생한 상황이나 궁금한 내용을 자세히 적어주시면 빠른 해결에 도움이 됩니다."
+              data-placeholder-en="Please describe your question or issue in detail (steps to reproduce help a lot for bug reports)."
+            ></textarea>
+          </div>
+
+          <div class="form-field form-field-full">
+            <label class="checkbox-row">
+              <input type="checkbox" name="consent" required />
+              <span data-lang="ko">
+                문의 답변을 위해 입력하신 이메일 주소 및 문의 내용을 처리하는 것에 동의합니다. (<a href="./privacy.html">개인정보처리방침</a>)
+              </span>
+              <span data-lang="en">
+                I agree to the processing of my email address and message solely to respond to this support inquiry. (<a href="./privacy.html">Privacy Policy</a>)
+              </span>
+            </label>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">
+            <span data-lang="ko">문의 보내기</span>
+            <span data-lang="en">Send Inquiry</span>
+          </button>
+          <button type="reset" class="btn btn-outline">
+            <span data-lang="ko">초기화</span>
+            <span data-lang="en">Reset</span>
+          </button>
+        </div>
+
+        <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+        <!-- Fallback preview when FORM_ENDPOINT is not configured yet -->
+        <div id="mailto-fallback-box" hidden style="margin-top:16px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;">
+            <strong style="font-size:13.5px;">
+              <span data-lang="ko">작성된 문의 내용 (복사용)</span>
+              <span data-lang="en">Formatted Message (For Copy)</span>
+            </strong>
+            <button id="mailto-copy-btn" type="button" class="btn btn-outline btn-sm" data-copy-text="">
+              <span data-lang="ko">문의 내용 복사</span>
+              <span data-lang="en">Copy Message</span>
+            </button>
+          </div>
+          <pre id="mailto-preview-text" class="fallback-preview"></pre>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 ZeroCal · jeahana</span>
+      <div class="footer-links">
+        <a href="./index.html"><span data-lang="ko">지원 메인</span><span data-lang="en">Overview</span></a>
+        <a href="./privacy.html"><span data-lang="ko">개인정보처리방침</span><span data-lang="en">Privacy Policy</span></a>
+        <a href="./terms.html"><span data-lang="ko">이용약관</span><span data-lang="en">Terms of Service</span></a>
+        <a href="./faq.html">FAQ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-title-ko="앱 고객지원 센터 | My App Support" data-title-en="App Support Center | My App Support">앱 고객지원 센터 | My App Support</title>
+  <meta name="description" content="Official support center, privacy policies, terms of service, FAQs, and contact forms for apps by jeahana." />
+  <link rel="icon" type="image/png" href="./assets/icons/zerocal.png" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-group">
+        <a class="brand-link" href="./index.html">
+          <span>My App Support</span>
+        </a>
+      </div>
+      <div class="header-controls">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="ko" aria-pressed="true">KO</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="icon-btn" data-toggle-theme aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container stack">
+    <section class="card">
+      <div data-lang="ko">
+        <h1 class="page-title">앱 고객지원 센터</h1>
+        <p class="page-subtitle">출시된 앱의 사용 안내, 자주 묻는 질문(FAQ), 개인정보처리방침, 이용약관 및 문의 접수 창구를 제공합니다.</p>
+      </div>
+      <div data-lang="en">
+        <h1 class="page-title">App Support Center</h1>
+        <p class="page-subtitle">Official documentation, FAQs, privacy policies, terms of service, and support contacts for our mobile apps.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">
+        <span data-lang="ko">지원 중인 앱</span>
+        <span data-lang="en">Supported Apps</span>
+      </h2>
+
+      <div class="grid-2">
+        <!-- App Card: ZeroCal -->
+        <article class="card">
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px;">
+            <img class="hero-icon" style="width:56px; height:56px; border-radius:14px;" src="./assets/icons/zerocal.png" alt="ZeroCal app icon" />
+            <div>
+              <h3 style="margin:0; font-size:18px; font-weight:800;">ZeroCal</h3>
+              <p style="margin:2px 0 0; font-size:13px; color:var(--text-muted);">
+                <span data-lang="ko">제로섬 칼로리 &amp; 간헐적 단식 트래커</span>
+                <span data-lang="en">Zero-Sum Calorie &amp; Intermittent Fasting Tracker</span>
+              </p>
+            </div>
+          </div>
+
+          <p style="margin:0 0 12px; font-size:14px; color:var(--text-secondary);">
+            <span data-lang="ko">회원가입과 외부 서버 없이 기기 내부에서만 동작하는 오프라인 우선 건강 트래커입니다.</span>
+            <span data-lang="en">An offline-first, on-device calorie balance and intermittent fasting tracker with no accounts or remote servers.</span>
+          </p>
+
+          <div class="meta-row" style="margin-top:0; margin-bottom:16px;">
+            <span class="badge badge-primary">iOS &amp; Android</span>
+            <span class="badge">v1.0.1</span>
+            <span class="badge" data-lang="ko">오프라인 우선</span>
+            <span class="badge" data-lang="en">On-Device</span>
+          </div>
+
+          <div class="btn-row" style="margin-top:0;">
+            <a class="btn btn-primary btn-sm" href="./apps/zerocal/index.html">
+              <span data-lang="ko">지원 메인</span>
+              <span data-lang="en">Support Home</span>
+            </a>
+            <a class="btn btn-outline btn-sm" href="./apps/zerocal/faq.html">
+              <span data-lang="ko">FAQ</span>
+              <span data-lang="en">FAQ</span>
+            </a>
+            <a class="btn btn-outline btn-sm" href="./apps/zerocal/privacy.html">
+              <span data-lang="ko">개인정보처리방침</span>
+              <span data-lang="en">Privacy</span>
+            </a>
+            <a class="btn btn-outline btn-sm" href="./apps/zerocal/contact.html">
+              <span data-lang="ko">문의하기</span>
+              <span data-lang="en">Contact</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Placeholder for Future Apps -->
+        <article class="card" style="display:flex; flex-direction:column; justify-content:center; border-style:dashed; background-color:var(--bg-surface-soft);">
+          <div data-lang="ko">
+            <h3 style="margin:0 0 6px; font-size:16px; color:var(--text-secondary);">새로운 앱이 곧 추가됩니다</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-muted);">
+              앞으로 출시되는 모든 앱의 정책과 고객지원 페이지도 이 허브에서 통합 관리됩니다.
+            </p>
+          </div>
+          <div data-lang="en">
+            <h3 style="margin:0 0 6px; font-size:16px; color:var(--text-secondary);">More Apps Coming Soon</h3>
+            <p style="margin:0; font-size:13.5px; color:var(--text-muted);">
+              Support hubs, privacy policies, and FAQs for upcoming apps will also be hosted here.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 jeahana. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="./apps/zerocal/index.html">ZeroCal</a>
+        <a href="mailto:jeahana@gmail.com">jeahana@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/site.js"></script>
+</body>
+</html>
