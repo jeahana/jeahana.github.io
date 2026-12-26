@@ -52,20 +52,10 @@ my-app-support/
 
 ---
 
-## 문의 폼 직접 전송 설정 (Formspree / Web3Forms)
+## 문의하기 (Google Forms 연동)
 
-기본 상태에서는 사용자가 문의 폼을 제출하면 **미리 작성된 이메일(`mailto:`) + 복사용 텍스트**로 동작합니다.  
-이메일 앱 없이 **사이트 내에서 바로 이메일 수신**을 원하시면:
-
-1. [Formspree](https://formspree.io/) 또는 [Web3Forms](https://web3forms.com/)에서 무료 폼 엔드포인트를 발급받습니다.
-2. `assets/js/site.js` 상단의 `CONTACT_CONFIG.FORM_ENDPOINT`에 URL을 붙여넣습니다.
-   ```js
-   const CONTACT_CONFIG = {
-     FORM_ENDPOINT: "https://formspree.io/f/yourFormId",
-     SUPPORT_EMAIL: "jeahana@gmail.com",
-   };
-   ```
-3. 저장 후 푸시하면 즉시 비동기 직접 전송 모드로 전환됩니다.
+`apps/zerocal/contact.html`에 Google Forms가 반응형 `<iframe>`으로 임베드되어 있으며, 상단에 **새 창에서 양식 열기** 버튼과 이메일 복사 버튼을 함께 제공합니다.  
+접수된 문의는 Google Forms 응답 및 연결된 스프레드시트/Gmail 알림으로 확인할 수 있습니다.
 
 ---
 

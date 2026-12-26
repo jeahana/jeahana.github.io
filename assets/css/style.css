@@ -798,6 +798,21 @@ textarea.form-control {
   color: var(--text-primary);
 }
 
+/* Embedded Google Form */
+.form-embed-card {
+  padding: 0;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.google-form-frame {
+  display: block;
+  width: 100%;
+  min-height: 980px;
+  border: 0;
+  background-color: #FFFFFF;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border-hairline);
