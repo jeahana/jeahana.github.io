@@ -38,17 +38,17 @@ my-app-support/
 
 ### ZeroCal 스토어 등록용 URL
 - **지원 URL (App Store / Google Play)**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/`
+  `https://jeahana.github.io/apps/zerocal/`
 - **개인정보처리방침 (한국어)**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/privacy.html?lang=ko`
+  `https://jeahana.github.io/apps/zerocal/privacy.html?lang=ko`
 - **개인정보처리방침 (영어)**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/privacy.html?lang=en`
+  `https://jeahana.github.io/apps/zerocal/privacy.html?lang=en`
 - **이용약관**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/terms.html`
+  `https://jeahana.github.io/apps/zerocal/terms.html`
 - **FAQ**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/faq.html`
+  `https://jeahana.github.io/apps/zerocal/faq.html`
 - **문의하기**:
-  `https://jeahana.github.io/my-app-support/apps/zerocal/contact.html`
+  `https://jeahana.github.io/apps/zerocal/contact.html`
 
 ---
 
